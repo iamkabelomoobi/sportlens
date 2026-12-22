@@ -22,7 +22,7 @@
     "@sportlens/domain": "file:../../packages/domain",
     "@sportlens/types": "file:../../packages/types",
     "@types/nodemailer": "^8.0.2",
-    "better-auth": "^1.7.10",
+    "better-auth": "^1.7.16",
     "class-transformer": "^0.5.1",
     "class-validator": "^0.14.2",
     "ioredis": "^5.8.1",
